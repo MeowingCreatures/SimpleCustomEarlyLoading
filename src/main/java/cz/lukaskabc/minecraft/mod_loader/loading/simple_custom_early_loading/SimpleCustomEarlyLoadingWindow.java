@@ -125,6 +125,8 @@ public class SimpleCustomEarlyLoadingWindow extends DisplayWindow implements Imm
             elements.add(new StartupProgressBar(font, barConfig).get());
         });
 
+        elements.add(new Tips(font).get());
+
         // from forge early loading:
         if (configuration.isPerformanceBar()) {
             // top middle memory info
