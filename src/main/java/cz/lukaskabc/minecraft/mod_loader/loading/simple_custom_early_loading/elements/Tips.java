@@ -23,7 +23,7 @@ public class Tips extends ProgressBar implements Supplier<RenderElement> {
     private static final Logger LOG = LogManager.getLogger();
     // `frameNumber` is incremented at an approximately fixed rate of 50 ms, i.e. 20 Hz.
     private static int FRAMES_PER_TIP = 20 * 8;
-    private static int COLOR = 0xFF83B2D8;
+    private static int COLOR = 0xFF3DB0F2;
 
     private int lineSpacing;
     private ElementPosition position;
